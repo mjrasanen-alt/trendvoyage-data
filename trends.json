@@ -1,0 +1,481 @@
+{
+  "updatedAt": "2026-12-28T23:03:55Z",
+  "source": "Wikimedia & Wikivoyage Pageviews API",
+  "destinations": [
+    {
+      "id": "tirana",
+      "city": "Tirana",
+      "country": "Albania",
+      "wiki": "Tirana",
+      "cat": "culture",
+      "avg28d": 706,
+      "daily7d": [
+        721,
+        736,
+        584,
+        974,
+        596,
+        596,
+        635
+      ],
+      "med7d": 635,
+      "wvShare": 0.15
+    },
+    {
+      "id": "kotor",
+      "city": "Kotor",
+      "country": "Montenegro",
+      "wiki": "Kotor",
+      "cat": "coast",
+      "avg28d": 361,
+      "daily7d": [
+        293,
+        247,
+        244,
+        227,
+        256,
+        316,
+        307
+      ],
+      "med7d": 256,
+      "wvShare": 0.15
+    },
+    {
+      "id": "tromso",
+      "city": "Tromsø",
+      "country": "Norway",
+      "wiki": "Tromsø",
+      "cat": "nature",
+      "avg28d": 710,
+      "daily7d": [
+        888,
+        838,
+        699,
+        777,
+        730,
+        674,
+        752
+      ],
+      "med7d": 752,
+      "wvShare": 0.15
+    },
+    {
+      "id": "kanazawa",
+      "city": "Kanazawa",
+      "country": "Japan",
+      "wiki": "Kanazawa",
+      "cat": "culture",
+      "avg28d": 280,
+      "daily7d": [
+        236,
+        241,
+        224,
+        6964,
+        2029,
+        456,
+        379
+      ],
+      "med7d": 379,
+      "wvShare": 0.15
+    },
+    {
+      "id": "dolomites",
+      "city": "Dolomites",
+      "country": "Italy",
+      "wiki": "Dolomites",
+      "cat": "alpine",
+      "avg28d": 1123,
+      "daily7d": [
+        1038,
+        1877,
+        1626,
+        1323,
+        1467,
+        1562,
+        1495
+      ],
+      "med7d": 1495,
+      "wvShare": 0.15
+    },
+    {
+      "id": "oaxaca",
+      "city": "Oaxaca",
+      "country": "Mexico",
+      "wiki": "Oaxaca",
+      "cat": "culture",
+      "avg28d": 855,
+      "daily7d": [
+        891,
+        886,
+        1013,
+        805,
+        787,
+        886,
+        976
+      ],
+      "med7d": 886,
+      "wvShare": 0.15
+    },
+    {
+      "id": "madeira",
+      "city": "Madeira",
+      "country": "Portugal",
+      "wiki": "Madeira",
+      "cat": "coast",
+      "avg28d": 1817,
+      "daily7d": [
+        5245,
+        1839,
+        1761,
+        2050,
+        2572,
+        2090,
+        2068
+      ],
+      "med7d": 2068,
+      "wvShare": 0.15
+    },
+    {
+      "id": "tbilisi",
+      "city": "Tbilisi",
+      "country": "Georgia",
+      "wiki": "Tbilisi",
+      "cat": "culture",
+      "avg28d": 1318,
+      "daily7d": [
+        1303,
+        1325,
+        1259,
+        1244,
+        1079,
+        1149,
+        1304
+      ],
+      "med7d": 1259,
+      "wvShare": 0.15
+    },
+    {
+      "id": "lisbon",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "wiki": "Lisbon",
+      "cat": "coast",
+      "avg28d": 1820,
+      "daily7d": [
+        2142,
+        2264,
+        2228,
+        2612,
+        2333,
+        2250,
+        2504
+      ],
+      "med7d": 2264,
+      "wvShare": 0.25
+    },
+    {
+      "id": "kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "wiki": "Kyoto",
+      "cat": "culture",
+      "avg28d": 1445,
+      "daily7d": [
+        1486,
+        2181,
+        2182,
+        1538,
+        1296,
+        1498,
+        1671
+      ],
+      "med7d": 1538,
+      "wvShare": 0.3
+    },
+    {
+      "id": "banff",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki": "Banff",
+      "cat": "alpine",
+      "avg28d": 100,
+      "daily7d": [
+        10,
+        12,
+        15,
+        14,
+        22,
+        14,
+        15
+      ],
+      "med7d": 14,
+      "wvShare": 0.55
+    },
+    {
+      "id": "santorini",
+      "city": "Santorini",
+      "country": "Greece",
+      "wiki": "Santorini",
+      "cat": "coast",
+      "avg28d": 638,
+      "daily7d": [
+        659,
+        646,
+        646,
+        9985,
+        1887,
+        820,
+        746
+      ],
+      "med7d": 746,
+      "wvShare": 0.15
+    },
+    {
+      "id": "queenstown",
+      "city": "Queenstown",
+      "country": "New Zealand",
+      "wiki": "Queenstown,_New_Zealand",
+      "cat": "alpine",
+      "avg28d": 527,
+      "daily7d": [
+        527,
+        613,
+        542,
+        6717,
+        1856,
+        740,
+        754
+      ],
+      "med7d": 740,
+      "wvShare": 0.15
+    },
+    {
+      "id": "tallinn",
+      "city": "Tallinn",
+      "country": "Estonia",
+      "wiki": "Tallinn",
+      "cat": "culture",
+      "avg28d": 1990,
+      "daily7d": [
+        1806,
+        2175,
+        1979,
+        1582,
+        1332,
+        2024,
+        1835
+      ],
+      "med7d": 1835,
+      "wvShare": 0.15
+    },
+    {
+      "id": "lofoten",
+      "city": "Lofoten",
+      "country": "Norway",
+      "wiki": "Lofoten",
+      "cat": "nature",
+      "avg28d": 305,
+      "daily7d": [
+        441,
+        340,
+        313,
+        241,
+        306,
+        332,
+        330
+      ],
+      "med7d": 330,
+      "wvShare": 0.15
+    },
+    {
+      "id": "udaipur",
+      "city": "Udaipur",
+      "country": "India",
+      "wiki": "Udaipur",
+      "cat": "culture",
+      "avg28d": 492,
+      "daily7d": [
+        460,
+        441,
+        474,
+        436,
+        463,
+        589,
+        502
+      ],
+      "med7d": 463,
+      "wvShare": 0.15
+    },
+    {
+      "id": "florianopolis",
+      "city": "Florianópolis",
+      "country": "Brazil",
+      "wiki": "Florianópolis",
+      "cat": "coast",
+      "avg28d": 402,
+      "daily7d": [
+        394,
+        550,
+        421,
+        386,
+        368,
+        428,
+        422
+      ],
+      "med7d": 421,
+      "wvShare": 0.15
+    },
+    {
+      "id": "chamonix",
+      "city": "Chamonix",
+      "country": "France",
+      "wiki": "Chamonix",
+      "cat": "alpine",
+      "avg28d": 322,
+      "daily7d": [
+        336,
+        336,
+        366,
+        345,
+        383,
+        417,
+        425
+      ],
+      "med7d": 366,
+      "wvShare": 0.15
+    },
+    {
+      "id": "jeju",
+      "city": "Jeju Island",
+      "country": "South Korea",
+      "wiki": "Jeju_Island",
+      "cat": "nature",
+      "avg28d": 733,
+      "daily7d": [
+        688,
+        704,
+        663,
+        702,
+        730,
+        697,
+        725
+      ],
+      "med7d": 702,
+      "wvShare": 0.15
+    },
+    {
+      "id": "faroe",
+      "city": "Faroe Islands",
+      "country": "Denmark",
+      "wiki": "Faroe_Islands",
+      "cat": "nature",
+      "avg28d": 2896,
+      "daily7d": [
+        3867,
+        3113,
+        2519,
+        2864,
+        2861,
+        2833,
+        2945
+      ],
+      "med7d": 2864,
+      "wvShare": 0.15
+    },
+    {
+      "id": "seville",
+      "city": "Seville",
+      "country": "Spain",
+      "wiki": "Seville",
+      "cat": "culture",
+      "avg28d": 1314,
+      "daily7d": [
+        1194,
+        1192,
+        1150,
+        1117,
+        1162,
+        1214,
+        1337
+      ],
+      "med7d": 1192,
+      "wvShare": 0.15
+    },
+    {
+      "id": "zermatt",
+      "city": "Zermatt",
+      "country": "Switzerland",
+      "wiki": "Zermatt",
+      "cat": "alpine",
+      "avg28d": 277,
+      "daily7d": [
+        319,
+        343,
+        363,
+        331,
+        431,
+        446,
+        454
+      ],
+      "med7d": 363,
+      "wvShare": 0.15
+    },
+    {
+      "id": "colmar",
+      "city": "Colmar",
+      "country": "France",
+      "wiki": "Colmar",
+      "cat": "culture",
+      "avg28d": 484,
+      "daily7d": [
+        508,
+        487,
+        503,
+        464,
+        504,
+        487,
+        589
+      ],
+      "med7d": 503,
+      "wvShare": 0.15
+    },
+    {
+      "id": "azores",
+      "city": "Azores",
+      "country": "Portugal",
+      "wiki": "Azores",
+      "cat": "nature",
+      "avg28d": 2253,
+      "daily7d": [
+        2100,
+        1745,
+        1720,
+        1788,
+        2043,
+        1827,
+        2078
+      ],
+      "med7d": 1827,
+      "wvShare": 0.15
+    },
+    {
+      "id": "tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "wiki": "Tokyo",
+      "cat": "culture",
+      "avg28d": 3892,
+      "daily7d": [
+        3941,
+        3561,
+        3696,
+        3741,
+        3220,
+        3511,
+        3609
+      ],
+      "med7d": 3609,
+      "wvShare": 0.15
+    }
+  ]
+}
