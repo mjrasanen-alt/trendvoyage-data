@@ -14,8 +14,8 @@ jobs:
     steps:
       - name: Checkout main
         run: |
+          rm -rf repo
           git clone --depth 1 --branch main https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git repo
-          cd repo
 
       - uses: actions/setup-python@v5
         with:
@@ -26,12 +26,12 @@ jobs:
 
       - name: Commit trends.json
         run: |
-          cd repo
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add trends.json
-          git diff --staged --quiet || git commit -m "chore: update weekly trends.json"
-          git push origin main
+          git -C repo config user.name "github-actions[bot]"
+          git -C repo config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C repo add trends.json
+          git -C repo diff --staged --quiet || git -C repo commit -m "chore: update weekly trends.json"
+          git -C repo push origin main
+
 
 
 
