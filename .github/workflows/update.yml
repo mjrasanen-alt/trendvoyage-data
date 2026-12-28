@@ -21,16 +21,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate trends.json
-        run: python repo/update_trends.py
+      - name: Generate and save trends.json
+        run: |
+          python repo/update_trends.py
+          mv trends.json repo/trends.json
 
-      - name: Commit trends.json
+      - name: Save trends.json to GitHub
         run: |
           git -C repo config user.name "github-actions[bot]"
           git -C repo config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C repo add trends.json
           git -C repo diff --staged --quiet || git -C repo commit -m "chore: update weekly trends.json"
           git -C repo push origin main
+
 
 
 
