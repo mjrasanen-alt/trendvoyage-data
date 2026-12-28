@@ -12,13 +12,20 @@ jobs:
   build-trends:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+       - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+       - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate trends.json
+
+       - name: Generate trends.json
         run: python update_trends.py
-      - name: Commit updated trends.json
+
+       - name: Commit updated trends.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
